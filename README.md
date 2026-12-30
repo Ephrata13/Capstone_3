@@ -64,7 +64,9 @@
 
 ##### \[Watch my Capstone 3 video](capstone3\_video.mp4)
 
-# 
+##### \- Correction: at 4:05, Massachusetts online sales in 2025 were $2.5 million.
+
+
 
 # \## Tools
 

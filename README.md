@@ -60,7 +60,9 @@
 
 # \## Video
 
-##### \[link coming soon]
+##### 
+
+##### \[Watch my Capstone 3 video](capstone3\_video.mp4)
 
 # 
 

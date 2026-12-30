@@ -38,6 +38,18 @@
 
 # 
 
+# \## Data Model
+
+##### The Sales table connects to Products, Store Locations, Regions and Calendar.
+
+##### 
+
+##### !\[Data model](data\_model.png)
+
+
+
+
+
 # \## Assumptions
 
 ##### \- Online sales are counted by ship-to state
